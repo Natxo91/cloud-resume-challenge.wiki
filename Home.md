@@ -4,19 +4,28 @@ I'm Ignacio and i have made this "famous" cloud-resume-challenge (https://cloudr
 
 This is my checklist so far
 
-- [X] HTML & CSS
-- [X] Static S3 Website
-- [X] HTTPS
-- [X] DNS
+I installed AWS CLI and started building my application using a CloudFormation template from the beginning () 
+
+[X] Infrastructure as Code
+
+Then i created the Front-End
+- [X] I then deployed my application asStatic S3 Website
+- [X] HTTPS: I used a cloudfront distribution to which i attached a SSL certificate from ACM manager
+- [X] DNS: I bought a custom domain https://ignaciolarranaga and created a hosted zone. 
 - [X] Javascript
-- [X] Database
-- [X] API
-- [X] Python
-- [X] Infrastructure as Code
+- [X] HTML & CSS: I used a template from the internet, because my focus was on the workflow.
+ 
+and then the Back-end part
+
+- [X] Dynamo Database to store the number of visitors 
+- [X] API gateway using Python: a get-function to retrieve the number of visitors and a put-function to update the dynamo-db database.
+
+Finally, i uploaded my project to Github and implemented CI|CD using Github Actions
+
 - [X] Source Control
-- [ ] Unit Tests 
-- [ ] CI/CD (Backend)
-- [ ] CI/CD (Front End)
-- [ ] Certification 
+- [X] Unit Tests 
+- [X] CI/CD (Backend)
+- [X] CI/CD (Front End)
+- [X] Certification 
 
 
