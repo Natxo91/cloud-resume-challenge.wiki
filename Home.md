@@ -1,6 +1,6 @@
 Welcome to the cloud-resume-challenge wiki!
 
-I'm Ignacio and i have made this "famous" cloud-resume-challenge (https://cloudresumechallenge.dev/) to get some hands-on experience with AWS and public cloud in general. Although I started with the original list, I then found the Open up the cloud channel on youtube, and that is what i've used as guide. 
+I'm Ignacio and i have made this "famous" cloud-resume-challenge (https://cloudresumechallenge.dev/) to get some hands-on experience with AWS and public cloud in general. Although I started with the original list, I then found the [Open up the cloud ](https://www.youtube.com/c/OpenUpTheCloud) channel on youtube, and that is what i've used as guide. 
 
 I installed AWS CLI and started building my application using a CloudFormation template from the beginning 
 
