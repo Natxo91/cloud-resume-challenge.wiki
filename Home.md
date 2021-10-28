@@ -25,6 +25,9 @@ Finally, i uploaded my project to Github and implemented CI|CD using Github Acti
 - [X] Unit Tests 
 - [X] CI/CD (Backend)
 - [X] CI/CD (Front End)
+
+Finally, on 27th october, I got my AWS Cloud Practitioner Certification. I chose to do it at the end so i would feel more confident facing the exam after having some hands-on experience. 
+
 - [X] Certification 
 
 
